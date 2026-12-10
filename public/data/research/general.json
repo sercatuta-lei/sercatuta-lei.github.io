@@ -2,8 +2,54 @@
   "slug": "general",
   "name": "general",
   "channel": "general",
-  "last_updated": "2026-12-03T22:01:04.026489",
+  "last_updated": "2026-12-10T11:10:06.814263",
   "days": [
+    {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "owner": [],
+      "replies": [
+        {
+          "author": "Fadul Sikder",
+          "content": "Congratulations Krishna. Very happy for you :tada::tada:"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "owner": [],
+      "replies": [
+        {
+          "author": "Dr. Lei",
+          "content": "@channel I am happy to share that Krishna has accepted a tenure-track faculty position at Oklahoma State University. This is wonderful news especially as the academic job market is particularly tight these days and in the fall semester. Congratulations. and job well-done, Krishna!"
+        },
+        {
+          "author": "Dr. Lei",
+          "content": "@U098Q8Y55MW Can you please post a message on our group website to congratulate Krishna on this and also for his successful defense? Thanks."
+        },
+        {
+          "author": "Arjun Dahal",
+          "content": "Congratulations Krishna."
+        },
+        {
+          "author": "Pujan Budhathoki",
+          "content": "Congratulations Krishna :tada::tada:"
+        },
+        {
+          "author": "Hitha Alex",
+          "content": "Congratulations @Krishna Khadka !! All the best!"
+        },
+        {
+          "author": "Krishna Khadka",
+          "content": "Thank you, Dr. Lei for your support, and thank you all for your best wishes. I look forward to future collaborations if possible. Thank you."
+        },
+        {
+          "author": "Saif Uddin Mahmud",
+          "content": "Great news!! Congratulations @Krishna Khadka!!"
+        }
+      ]
+    },
     {
       "id": "2026-11-20",
       "date": "2026-11-20",
@@ -225,25 +271,6 @@
         {
           "author": "Dr. Lei",
           "content": "FYI: This does not only apply to math, but to any scientific discipline. This is what the PhD study is about. The research projects are proxy tasks to developing ways of thinking, problem formulation, and problem solving.\n\n\"... In many fields and activities, years of training have traditionally served not only to produce a final answer or product, but also to develop understanding and the ability to formulate new questions and ideas. ...\"\n\n[terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics](https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/)"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-09",
-      "date": "2026-09-09",
-      "owner": [],
-      "replies": [
-        {
-          "author": "Dr. Lei",
-          "content": "@channel I have another student in CSE 4321 interested in doing research. If you can use any help for your projects, please let me know."
-        },
-        {
-          "author": "Shovon Niverd",
-          "content": "Dr Lei I would be interested in working with the student."
-        },
-        {
-          "author": "Dr. Lei",
-          "content": "Great. I will put you in touch with him."
         }
       ]
     }

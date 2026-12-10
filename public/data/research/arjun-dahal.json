@@ -2,8 +2,48 @@
   "slug": "arjun-dahal",
   "name": "Arjun Dahal",
   "channel": "arjun-research",
-  "last_updated": "2026-12-03T22:00:55.971117",
+  "last_updated": "2026-12-10T11:09:55.466950",
   "days": [
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "owner": [
+        "Thank you, Dr. Lei. Decision logic regions help with better testing and repair. I will work on it accordingly."
+      ],
+      "replies": [
+        {
+          "author": "Dr. Lei",
+          "content": "I don’t know what you mean by shortsighted. The key point is that the use case should make sense, i.e., it should match what people actually do in practice. Also, is there any reason why you want to skip testing? If the use of decision logic region does not help testing, can it really help repair?"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "owner": [
+        "Thank you, Dr. Lei. If we assume we have a training or validation set and find some training/validation instances to be discriminatory, can we just work on the repair (or would that be shortsighted)? Here, we assume we have access to the data distribution since we are generating natural instances for the repair process."
+      ],
+      "replies": []
+    },
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "owner": [],
+      "replies": [
+        {
+          "author": "Dr. Lei",
+          "content": "I don’t understand the details of your approach. However, as I commented in your document, it is important to separate fairness testing from fairness repair. You can focus on repair, but it should start from a model that is known to be unfair, typically with a number of discriminatory instances from fairness testing."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "owner": [
+        "For the approach, I was trying to use all the training instances ( instead of 10, as indicated in the weekly status update ) and then use all the instances that are IDIs ( instead of picking the one from the region with the highest probability gap  - this new updated approach is more similar to what SE papers do for testing followed by repair ).\nI was moving the instance in the latent space under the region loss guidance and the classifier’s guidance ( for the decision boundary ). However, there are 2 problems: the training instance’s region mightn’t be its reconstructed version’s region ( due to reconstruction error ). For now, I am using the reconstructed instances region for region guidance ( since, we are going to use reconstructed instances as IDIs for repair - it might not matter whether it’s actual instance or reconstructed one - if know if it’s alright ). Second, during movement, instances most often move from region A to region B (and in some cases yield an IDI in region B). Please let me know if I should keep or discard those instances for repair ( our repair mechanism doesn’t have any specific logic to work on it; it just uses IDIs for repair from each region under region guidance and classifier guidance ). Keeping those would make our approach similar to global repair ( what most of the SE papers do); discarding them would result in us not using the IDIs found.\n\nPlease let me know how I can work on these."
+      ],
+      "replies": []
+    },
     {
       "id": "2026-11-16",
       "date": "2026-11-16",
@@ -25,34 +65,6 @@
           "content": "I would suggest you sample the different decision-logic regions even if they do not have a decision boundary. In general, for every region, with or without a decision boundary, try to have samples close to boundary, representative interior samples, and samples that are highly sensitive to protective attributes. The latter two are important as sometimes the decision logic is so biased that every point may be away from the decision boundary."
         }
       ]
-    },
-    {
-      "id": "2026-09-10",
-      "date": "2026-09-10",
-      "owner": [
-        "Thank You, Dr. Lei for the feedback. I will outline and work accordingly to show the novelty of our approach."
-      ],
-      "replies": []
-    },
-    {
-      "id": "2026-09-09",
-      "date": "2026-09-09",
-      "owner": [],
-      "replies": [
-        {
-          "author": "Dr. Lei",
-          "content": "I don't quite remember the details of what you are trying to do, after such a long while. Some general comments:\n\n\n1. Key insight/novelty is the key. Try to explain the key insight/novelty in a way that a 3rd-person can understand, probably no more than five sentences. What you do would not matter, research-wise, if you cannot clearly explain the key insight/novelty in a way other people can appreciate.\n2. Focus your work on the key insight/novelty. What you are outlining seems to be a very involved process, and most steps do not seem directly related to the notion of decision logic region, which seems to be your key insight. Clearly spell out what is your contribution, and what is existing work you are just trying to use. You should minimize the amount of work/effort on parts that are not your major contributions.\n3. Try not to limit yourself to existing problems/setups/incremental improvements of existing solutions. It is not only difficult for you to develop a better solution (I am not saying this is not possible), but more importantly, what you do can be easily dismissed as lack of novelty/significant research contributions."
-        }
-      ]
-    },
-    {
-      "id": "2026-09-08",
-      "date": "2026-09-08",
-      "owner": [
-        "**Main idea**\n\nDiscover regions near a black-box classifier’s decision boundary that exhibit different feature sensitivities and interactions, then use these regions to guide the search for instances near the decision boundary. These instances would be further passed through the TabChange framework to find counterfactuals on sensitive attributes; the pair would then be used to check discrimination in the black-box model and repair the bias of the model.\n\n**Steps:**\n**1. Train models:**\nInput: training data\nOutput: classifier, GAN, and constraints\nTrain the classifier, preprocessing, CTGAN, and obtain the associated constraints.\n\n2. **Define decision signatures:**\nInput: training rows and classifier\nOutput: decision signature for each row (and normalization scheme)\nQuery instances and obtain their decision signatures; select sensitivity components ( primary focus on sensitive attribute sensitivity and its second-order interactions, and the rest of them based on average magnitude strength)\n\n**3. Explore the boundary:**\nInput: frozen CTGAN and 1.5 million sampled latents\nOutput: boundary candidates with their probabilities, and corresponding latents\nDecode possible boundary samples, query the black box model, and then guide the samples towards the decision boundary.\n\n\n\n1. **Discover boundary regions:** \n\nInput: boundary candidates\nOutput: supported regions with labels\nVerify probabilities to determine whether the instances are boundary samples or not, and cluster the samples using their decision signatures ( use normalization from step 2). From this stage onwards, we will just search/exploit the clusters we have found.\n\n**5. Exploit selected regions:**\nInput: boundary regions\nOutput: additional boundary samples\nTrain a region predictor and guide fresh latent searches toward selected regions; exploit to find more possible discriminatory latents ( near the decision boundary ).\n\n**6. Find the counterfactuals on the sensitive attribute**\nInput: Boundary samples from the decision regions\nOutput: Counterfactuals on sensitive attribute for those instances\nUse the TabChange framework to find the counterfactuals on the sensitive attribute.\n\n**7. Test fairness:**\nInput: sensitive-attribute counterfactuals\nOutput: verified fairness-test pairs\nQuery both pairs, check prediction disagreements on the pair, and report the number\n\n\n\n1. **Retrain the model for bias removal:**\n\nInput: verified fairness-test pairs\nOutput: train on these pairs to remove the bias from the model.\nSelect a few samples from each region that are discriminatory pairs, and then train the model on them to remove the bias.",
-        "Dr. Lei, I am looking for your feedback on the approach."
-      ],
-      "replies": []
     }
   ]
 }
