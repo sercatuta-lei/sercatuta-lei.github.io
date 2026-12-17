@@ -2,8 +2,37 @@
   "slug": "arjun-dahal",
   "name": "Arjun Dahal",
   "channel": "arjun-research",
-  "last_updated": "2026-12-10T11:09:55.466950",
+  "last_updated": "2026-12-17T03:06:50.221521",
   "days": [
+    {
+      "id": "2026-12-16",
+      "date": "2026-12-16",
+      "owner": [
+        "Thank you, Dr. Lei. I will work accordingly."
+      ],
+      "replies": [
+        {
+          "author": "Dr. Lei",
+          "content": "First, your approach is about fairness testing. So are the other approaches. Do they really care about how the features are preprocessed? Second, in principle, you don’t need to have the same preprocessing for all the different approaches. Instead, you only need to have the same preprocessing in a pairwise manner, i.e., when you compare each approach to another."
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "owner": [
+        "Dr. Lei, I have seen the following irregularities in the literature:\nCurrently, our pipeline uses min-max scaling for continuous features and one-hot encoding for categorical features for preprocessing.\nHowever, I can see other baselines ( though not evenly ) use feature binning for continuous features and label encoding for categorical features ( though the features aren’t nominal )\nThe model trained on the baselines differs from theirs and ours ( due to different preprocessing). Furthermore, some of these approaches’ search processes depend on the way the features are normalized (which makes replacement hard or uniform preprocessing hard to place). Furthermore, across ML venue papers and SE venue papers on fairness testing and repair, there isn’t uniformity on how features are processed and used for repair.\n\nIn this case, how should I approach this for an apples-to-apples comparison?"
+      ],
+      "replies": []
+    },
+    {
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "owner": [
+        "Attaching the pareto frontiers for our regional repair approach vs the global repair approach on the same budget ( both use the same models and the dataset for the start and the same repair budget  ). The curve is made for balanced accuracy vs reduction in fairness violations on the test set. Region based repair appraoch wins most of the cases. These are initial results, region based approach might require more hyperparameter tuning for better results."
+      ],
+      "replies": []
+    },
     {
       "id": "2026-12-09",
       "date": "2026-12-09",
