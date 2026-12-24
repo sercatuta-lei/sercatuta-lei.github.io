@@ -2,8 +2,53 @@
   "slug": "general",
   "name": "general",
   "channel": "general",
-  "last_updated": "2026-12-17T03:06:57.456310",
+  "last_updated": "2026-12-24T03:04:07.690043",
   "days": [
+    {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "owner": [],
+      "replies": [
+        {
+          "author": "Dr. Lei",
+          "content": "@channel Let us cancel the status reports for the next two weeks so that everyone enjoys the holiday season. Happy holidays to everyone!"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "owner": [],
+      "replies": [
+        {
+          "author": "Arjun Dahal",
+          "content": "Congratulations @Saif Uddin Mahmud."
+        },
+        {
+          "author": "Pujan Budhathoki",
+          "content": "Congratulations @Saif Uddin Mahmud :tada::tada:"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "owner": [],
+      "replies": [
+        {
+          "author": "Dr. Lei",
+          "content": "@channel Please join me to congratulate Saif for his paper, titled “Evaluating the Security of AI-Generated C++ Code: An Empirical Comparison with Human Baselines”, being accepted by ICSE, a top conference in Software Engineering. Excellent job, Saif!"
+        },
+        {
+          "author": "Saif Uddin Mahmud",
+          "content": "Thank you Dr. @Dr. Lei. As I mentioned in the other group, It would not be possible without your support! Thanks to the whole team!"
+        },
+        {
+          "author": "Krishna Khadka",
+          "content": "Congratulations @Saif Uddin Mahmud! Amazing Job!!"
+        }
+      ]
+    },
     {
       "id": "2026-12-08",
       "date": "2026-12-08",
@@ -221,45 +266,6 @@
         {
           "author": "Arjun Dahal",
           "content": "I am interested"
-        }
-      ]
-    },
-    {
-      "id": "2026-09-24",
-      "date": "2026-09-24",
-      "owner": [],
-      "replies": [
-        {
-          "author": "Dr. Lei",
-          "content": "@channel Please join me to congratulate Krishna for his paper, titled \"DD-CAM: Minimal Sufficient Explanations for Vision Models Using Delta Debugging\", being accepted by NeurIPS as Oral. This year, NeurIPS received 30709 valid paper submissions, among which only 112 (= 0.36%) papers accepted as Oral. This is an extraordinary accomplishment. Excellent job, Krishna!"
-        },
-        {
-          "author": "Shovon Niverd",
-          "content": "Congratulations @Krishna Khadka well deserved!!"
-        },
-        {
-          "author": "Dr. Lei",
-          "content": "@U098Q8Y55MW Can you please post this news to our website? Thanks."
-        },
-        {
-          "author": "Pujan Budhathoki",
-          "content": "Congratulations @Krishna Khadka. Excellent job."
-        },
-        {
-          "author": "Arjun Dahal",
-          "content": "Congratulations @Krishna Khadka"
-        },
-        {
-          "author": "Krishna Khadka",
-          "content": "Thank you so much, Dr. Lei!\nI’m very grateful for your guidance and support throughout this journey. I'm also very happy to see our work recognized this way."
-        },
-        {
-          "author": "Krishna Khadka",
-          "content": "Thank you everyone for all the support."
-        },
-        {
-          "author": "Fadul Sikder",
-          "content": "Congratulations Krishna. Great Work."
         }
       ]
     }

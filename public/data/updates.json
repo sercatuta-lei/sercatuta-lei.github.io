@@ -7,6 +7,11 @@
       "photo": "arjun.jpeg",
       "updates": [
         {
+          "date": "2026-12-17",
+          "content": "**Arjun Dahal:**\n\n**Milestone:**\nSubmit our Decision Logic Region-based testing and repair paper to IJCAI\n\n**Action Items:**\na. Write the draft  ( currently I have the approach section of the paper -  I have yet to write the introduction, literature review, and other parts of the paper )\nb. Complete running the baselines ( 5 out of 6 baselines have been run ). I have yet to run them all against different seeds and then compare the results.\n\n**Issues:**\nNone at the moment\n\nSome of the papers important to our work are:\n\nThis work is similar to ours in spirit; the difference is that it works on these regions in input space rather than the model’s decision space.\nGuo, Yingqian, Wentian Zhao, and Tian Song. “Towards Verifiable Fairness Testing: Auditable Coverage over Data-Supported Input Domains.” *Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering*. 2026.\n\nThis work does repair ( and is one of the baselines to compare to); I am thinking of how to reason: in principle, our heuristic-based approach is better than approaches that are verification based followed by repair.\nFayyazi, Arya, et al. “Efficient counterexample-guided fairness verification and repair of neural networks using satisfiability modulo convex programming.” *IJCAI 2025 Workshop on User-Aligned Assessment of Adaptive AI Systems*. 2025.",
+          "placeholder": false
+        },
+        {
           "date": "2026-12-10",
           "content": "**Arjun Dahal:**\n\n**Milestone:**\nCompleted the comparison of region-based repair against global repair across 9 dataset–attribute pairs with matched training-pair budgets for repair. External baseline integration is still in progress.\n\n**Action Items:**\nContinue comparing against external baselines and test IDI reduction versus balanced accuracy across different tolerance level of reduction in balanced accuracy.  I will update the results in the slack in my channel.\n\n**Changes:**\nI have used all available training instances in each region for start and use all distinct verified label-flip pairs for repair through multiple iterations of repair. ( this is similar to SE papers, where we use all training instances as seeds )\nBoth methods  ( regional and global ablation ) train for five rounds of 10 epochs, with the 3-percentage-point validation balanced-accuracy check applied after round 5.\n\n**Results:**\nRegion-based repair left fewer held-out discriminatory instances than global repair on all 9 pairs in the seed-42 run. Regional based approach win in 5 out of 9 cases, and in two cases where it loses on balanced accuracy the difference is minor.",
           "placeholder": false
@@ -274,6 +279,11 @@
       "slug": "saif-uddin-mahmud",
       "photo": "saif-pic.jpg",
       "updates": [
+        {
+          "date": "2026-12-24",
+          "content": "No update was provided for the week ending 2026-12-24.",
+          "placeholder": true
+        },
         {
           "date": "2026-12-17",
           "content": "No update was provided for the week ending 2026-12-17.",
@@ -553,6 +563,11 @@
       "photo": "fadul.jpg",
       "updates": [
         {
+          "date": "2026-12-24",
+          "content": "No update was provided for the week ending 2026-12-24.",
+          "placeholder": true
+        },
+        {
           "date": "2026-12-17",
           "content": "No update was provided for the week ending 2026-12-17.",
           "placeholder": true
@@ -831,6 +846,11 @@
       "photo": "krishna.jpeg",
       "updates": [
         {
+          "date": "2026-12-24",
+          "content": "No update was provided for the week ending 2026-12-24.",
+          "placeholder": true
+        },
+        {
           "date": "2026-12-17",
           "content": "No update was provided for the week ending 2026-12-17.",
           "placeholder": true
@@ -1093,6 +1113,11 @@
       "slug": "pujan-budhathoki",
       "photo": "pujan.png",
       "updates": [
+        {
+          "date": "2026-12-24",
+          "content": "No update was provided for the week ending 2026-12-24.",
+          "placeholder": true
+        },
         {
           "date": "2026-12-17",
           "content": "No update was provided for the week ending 2026-12-17.",
@@ -1372,6 +1397,11 @@
       "photo": "qiping.jpg",
       "updates": [
         {
+          "date": "2026-12-24",
+          "content": "No update was provided for the week ending 2026-12-24.",
+          "placeholder": true
+        },
+        {
           "date": "2026-12-17",
           "content": "No update was provided for the week ending 2026-12-17.",
           "placeholder": true
@@ -1645,6 +1675,11 @@
       "photo": "shovon_pereira.jpg",
       "updates": [
         {
+          "date": "2026-12-17",
+          "content": "**Shovon Niverd:**\n\n**Milestone:**\n\n\n1. LogicDistiller paper for IJCAI 2027 (abstract January 4, full paper January 11).\n\n**Action Items:**\n\n\n1. Justifying the logic signatures and logic maps\n\n\n1. On “gradients are local”: the gradient only decides which region a point belongs to, and the logic map models how the gradient changes across the region, so one region can have a different gradient at every point. I will try another version of the signature/map with feature importance and see how it performs and we can add both versions’ results.\n2. Current experiments show that logic regions fit the teacher’s rules better than groups by class, prediction or input position (105 of 108 settings), and that removing the maps leaves more misfit and needs almost twice as many regions. What’s missing is the distillation-level test. Planning an ablation that changes only where the regions come from: maps removed, k-means on the inputs, random regions, and assignment by gradient instead of the region learner.\n\n\n1. Writing: Introduction, approach, and experimental setup all of them have an initial skeleton right now. In the coming week I will share the details of all the experiments I am doing, justification of the design choices.\n2. One important thing, to ensure the results are not acheived by chance, results are collected by running different seeds and also we can present if the result is significant. I found a third relevant baseline named RankGauss that wlll also be done.\n\n**Issues:**\n\n\n1. Synthetic data generators like CTGAN, can also be a baseline, as data generated from this source can be used in distillation, still weighing in if this should be added.",
+          "placeholder": false
+        },
+        {
           "date": "2026-12-10",
           "content": "**Shovon Niverd:**\n\n**Milestone:**\n\n\n1. LogicDistiller paper for IJCAI 2027 (abstract January 4, full paper January 11).\n\n**Action Items:**\n\n\n1. I have the full framework for white-box tabular distillation; the signature currently includes Jacobian of the teacher. The setup involves all neural teacher and student. The query budget for the teacher with synthetic data is also limited for all baselines and our method. \n2. Two setup for the pipeline can be assumed, a. With full training data, b. limited data from same distribution\n3. Real rows taken from the teacher’s training data, finished on validation. With few rows, our method beats FAST-DAD (n = 200: median +1.77 points, significant in 8 of 10 settings, none against; n = 1,000: +0.71). \n4. Baselines: planning to add TabKD and other eligible black-box and white-box methods. Additionally, baselines that sample from confidence and class balanced regions are also added.\n5. Revised the introduction (use case, findings, contributions), added related work, rewrote the approach overview as a workflow.\n\n**Results:**\n\n\n1. Current results shows that our method have better results than the baselines, baselines mostly create synthetic data from learning the feature distribution.\n2. Also the regions we learn are good in terms of cosine similarity, also adaptive number of regions are also implemented.",
           "placeholder": false
@@ -1897,5 +1932,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-17T03:06:49.672045"
+  "last_updated": "2026-12-24T03:03:58.649301"
 }

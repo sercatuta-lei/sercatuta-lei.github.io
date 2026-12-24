@@ -2,7 +2,7 @@
   "slug": "krishna-khadka",
   "name": "Krishna Khadka",
   "channel": "krishna-research",
-  "last_updated": "2026-12-17T03:06:51.283879",
+  "last_updated": "2026-12-24T03:04:00.230969",
   "days": [
     {
       "id": "2026-09-25",
@@ -16,33 +16,6 @@
           "content": "Krishna, I made some comments up to and including Approach. The paper is in a very good shape. Thanks for putting it together."
         }
       ]
-    },
-    {
-      "id": "2026-09-24",
-      "date": "2026-09-24",
-      "owner": [
-        "Dr. Lei, the deadline is on Sat morning",
-        "So we have 2 more days"
-      ],
-      "replies": [
-        {
-          "author": "Dr. Lei",
-          "content": "I will take a look. But please go ahead to submit it tomorrow, if I am not able to give you feedback by the deadline."
-        },
-        {
-          "author": "Dr. Lei",
-          "content": "Great. I will try to make a pass and give you feedback on Friday."
-        }
-      ]
-    },
-    {
-      "id": "2026-09-23",
-      "date": "2026-09-23",
-      "owner": [
-        "Hi Dr. Lei, I've prepared first draft for your review. The draft is also available in the Overleaf Project Decision Logic Based Repair under ICLR folder.",
-        "I'm looking to run more ablations to show advantage of different components of our approach."
-      ],
-      "replies": []
     }
   ]
 }
