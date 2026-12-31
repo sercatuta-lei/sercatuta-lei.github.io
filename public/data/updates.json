@@ -7,6 +7,11 @@
       "photo": "arjun.jpeg",
       "updates": [
         {
+          "date": "2026-12-31",
+          "content": "No update was provided for the week ending 2026-12-31.",
+          "placeholder": true
+        },
+        {
           "date": "2026-12-17",
           "content": "**Arjun Dahal:**\n\n**Milestone:**\nSubmit our Decision Logic Region-based testing and repair paper to IJCAI\n\n**Action Items:**\na. Write the draft  ( currently I have the approach section of the paper -  I have yet to write the introduction, literature review, and other parts of the paper )\nb. Complete running the baselines ( 5 out of 6 baselines have been run ). I have yet to run them all against different seeds and then compare the results.\n\n**Issues:**\nNone at the moment\n\nSome of the papers important to our work are:\n\nThis work is similar to ours in spirit; the difference is that it works on these regions in input space rather than the model’s decision space.\nGuo, Yingqian, Wentian Zhao, and Tian Song. “Towards Verifiable Fairness Testing: Auditable Coverage over Data-Supported Input Domains.” *Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering*. 2026.\n\nThis work does repair ( and is one of the baselines to compare to); I am thinking of how to reason: in principle, our heuristic-based approach is better than approaches that are verification based followed by repair.\nFayyazi, Arya, et al. “Efficient counterexample-guided fairness verification and repair of neural networks using satisfiability modulo convex programming.” *IJCAI 2025 Workshop on User-Aligned Assessment of Adaptive AI Systems*. 2025.",
           "placeholder": false
@@ -279,6 +284,11 @@
       "slug": "saif-uddin-mahmud",
       "photo": "saif-pic.jpg",
       "updates": [
+        {
+          "date": "2026-12-31",
+          "content": "No update was provided for the week ending 2026-12-31.",
+          "placeholder": true
+        },
         {
           "date": "2026-12-24",
           "content": "No update was provided for the week ending 2026-12-24.",
@@ -563,6 +573,11 @@
       "photo": "fadul.jpg",
       "updates": [
         {
+          "date": "2026-12-31",
+          "content": "No update was provided for the week ending 2026-12-31.",
+          "placeholder": true
+        },
+        {
           "date": "2026-12-24",
           "content": "No update was provided for the week ending 2026-12-24.",
           "placeholder": true
@@ -846,6 +861,11 @@
       "photo": "krishna.jpeg",
       "updates": [
         {
+          "date": "2026-12-31",
+          "content": "No update was provided for the week ending 2026-12-31.",
+          "placeholder": true
+        },
+        {
           "date": "2026-12-24",
           "content": "No update was provided for the week ending 2026-12-24.",
           "placeholder": true
@@ -1113,6 +1133,11 @@
       "slug": "pujan-budhathoki",
       "photo": "pujan.png",
       "updates": [
+        {
+          "date": "2026-12-31",
+          "content": "No update was provided for the week ending 2026-12-31.",
+          "placeholder": true
+        },
         {
           "date": "2026-12-24",
           "content": "No update was provided for the week ending 2026-12-24.",
@@ -1397,6 +1422,11 @@
       "photo": "qiping.jpg",
       "updates": [
         {
+          "date": "2026-12-31",
+          "content": "No update was provided for the week ending 2026-12-31.",
+          "placeholder": true
+        },
+        {
           "date": "2026-12-24",
           "content": "No update was provided for the week ending 2026-12-24.",
           "placeholder": true
@@ -1675,6 +1705,11 @@
       "photo": "shovon_pereira.jpg",
       "updates": [
         {
+          "date": "2026-12-31",
+          "content": "No update was provided for the week ending 2026-12-31.",
+          "placeholder": true
+        },
+        {
           "date": "2026-12-17",
           "content": "**Shovon Niverd:**\n\n**Milestone:**\n\n\n1. LogicDistiller paper for IJCAI 2027 (abstract January 4, full paper January 11).\n\n**Action Items:**\n\n\n1. Justifying the logic signatures and logic maps\n\n\n1. On “gradients are local”: the gradient only decides which region a point belongs to, and the logic map models how the gradient changes across the region, so one region can have a different gradient at every point. I will try another version of the signature/map with feature importance and see how it performs and we can add both versions’ results.\n2. Current experiments show that logic regions fit the teacher’s rules better than groups by class, prediction or input position (105 of 108 settings), and that removing the maps leaves more misfit and needs almost twice as many regions. What’s missing is the distillation-level test. Planning an ablation that changes only where the regions come from: maps removed, k-means on the inputs, random regions, and assignment by gradient instead of the region learner.\n\n\n1. Writing: Introduction, approach, and experimental setup all of them have an initial skeleton right now. In the coming week I will share the details of all the experiments I am doing, justification of the design choices.\n2. One important thing, to ensure the results are not acheived by chance, results are collected by running different seeds and also we can present if the result is significant. I found a third relevant baseline named RankGauss that wlll also be done.\n\n**Issues:**\n\n\n1. Synthetic data generators like CTGAN, can also be a baseline, as data generated from this source can be used in distillation, still weighing in if this should be added.",
           "placeholder": false
@@ -1932,5 +1967,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-24T03:03:58.649301"
+  "last_updated": "2026-12-31T03:30:22.926919"
 }
